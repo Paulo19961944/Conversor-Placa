@@ -1,0 +1,147 @@
+*{
+    font-family: 'Poppins', sans-serif;
+}
+
+body{
+    min-height: 100vh;
+    background:
+    radial-gradient(circle at top left, #6a11cb 0%, transparent 30%),
+    radial-gradient(circle at bottom right, #2575fc 0%, transparent 30%),
+    #0f172a;
+    color: white;
+    overflow-x: hidden;
+}
+
+.main-card{
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.1);
+    backdrop-filter: blur(14px);
+    border-radius: 25px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.5);
+}
+
+.title{
+    font-weight: 700;
+    font-size: 2.3rem;
+    background: linear-gradient(90deg,#00dbde,#fc00ff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.subtitle{
+    color: #cbd5e1;
+    font-size: 0.95rem;
+}
+
+.form-control{
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.15);
+    color: white;
+    height: 60px;
+    border-radius: 14px;
+    font-size: 1.2rem;
+    text-align: center;
+    letter-spacing: 4px;
+    font-weight: 600;
+}
+
+.form-control:focus{
+    background: rgba(255,255,255,0.12);
+    color: white;
+    border-color: #00dbde;
+    box-shadow: 0 0 15px rgba(0,219,222,0.5);
+}
+
+.form-control::placeholder{
+    color: #94a3b8;
+}
+
+.btn-converter{
+    height: 58px;
+    border: none;
+    border-radius: 14px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    background: linear-gradient(90deg,#00dbde,#fc00ff);
+    transition: 0.3s;
+}
+
+.btn-converter:hover{
+    transform: translateY(-2px) scale(1.01);
+    box-shadow: 0 10px 20px rgba(252,0,255,0.3);
+}
+
+.resultado{
+    display: none;
+    animation: fade 0.4s ease;
+}
+
+@keyframes fade{
+    from{
+    opacity: 0;
+    transform: translateY(10px);
+    }
+    to{
+    opacity: 1;
+    transform: translateY(0);
+    }
+}
+
+.placa{
+    width: 100%;
+    max-width: 380px;
+    margin: auto;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+}
+
+.mercosul-top{
+    background: linear-gradient(90deg,#003399,#0055ff);
+    color: white;
+    text-align: center;
+    font-size: 13px;
+    padding: 5px;
+    letter-spacing: 3px;
+    font-weight: bold;
+}
+
+.placa-body{
+    background: #fff;
+    color: black;
+    text-align: center;
+    padding: 18px;
+    font-size: 2.3rem;
+    letter-spacing: 10px;
+    font-weight: 700;
+}
+
+.placa-antiga{
+    border: 5px solid #111;
+    background: #fff;
+    color: black;
+    text-align: center;
+    padding: 20px;
+    font-size: 2.3rem;
+    letter-spacing: 10px;
+    font-weight: 700;
+    border-radius: 18px;
+    max-width: 380px;
+    margin: auto;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+}
+
+.badge-custom{
+    background: linear-gradient(90deg,#00dbde,#fc00ff);
+    padding: 10px 16px;
+    border-radius: 50px;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.icon-car{
+    font-size: 60px;
+    background: linear-gradient(90deg,#00dbde,#fc00ff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
